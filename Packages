@@ -32,22 +32,6 @@ Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
 Version: 11.0.0
-Architecture: iphoneos-arm64
-Maintainer: aa22qq
-Installed-Size: 796
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_11.0.0_iphoneos-arm64.deb
-Size: 106758
-MD5sum: 0d2630550570abd9fbb1b7a2ba554b61
-SHA1: 9cabd593be039c11460938f3c5af390a12a1564e
-SHA256: 9c69307c3497c1573c84f3331736ac3c95903e067bcb747b8568a01cb754ffd2
-Section: Tweaks
-Description: 结合物理按键手势与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
-Author: aa22qq
-Name: AxisKeyGesture (多维轴向按键手势)
-
-Package: com.aa22qq.axiskey
-Version: 11.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aa22qq
 Installed-Size: 796
@@ -63,16 +47,16 @@ Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
-Version: 12.0.0
+Version: 11.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
-Installed-Size: 976
+Installed-Size: 796
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_12.0.0_iphoneos-arm64.deb
-Size: 128096
-MD5sum: 4fe7d0bb6b284d1182b1ba66cebca6bf
-SHA1: 3b48866f681c3a60e61be91b33548833f959cf97
-SHA256: 7ec47615eb0bb34ebe61dcc1d6eb92645fb550dff28c4e68effe6fc57c77285a
+Filename: ./debs/com.aa22qq.axiskey_11.0.0_iphoneos-arm64.deb
+Size: 106758
+MD5sum: 0d2630550570abd9fbb1b7a2ba554b61
+SHA1: 9cabd593be039c11460938f3c5af390a12a1564e
+SHA256: 9c69307c3497c1573c84f3331736ac3c95903e067bcb747b8568a01cb754ffd2
 Section: Tweaks
 Description: 结合物理按键手势与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
 Author: aa22qq
@@ -95,16 +79,16 @@ Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
-Version: 13.0.0
-Architecture: iphoneos-arm64e
+Version: 12.0.0
+Architecture: iphoneos-arm64
 Maintainer: aa22qq
-Installed-Size: 1116
+Installed-Size: 976
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_13.0.0_iphoneos-arm64e.deb
-Size: 155952
-MD5sum: 47973a7adbdf255428626e3d4c782d59
-SHA1: 3cf2ec3b883e31bfa52933733b420b6e6265d983
-SHA256: fdf070b20893166d21b3f015a45e203660b9b1b2884f558e3dda3e24c6ef4895
+Filename: ./debs/com.aa22qq.axiskey_12.0.0_iphoneos-arm64.deb
+Size: 128096
+MD5sum: 4fe7d0bb6b284d1182b1ba66cebca6bf
+SHA1: 3b48866f681c3a60e61be91b33548833f959cf97
+SHA256: 7ec47615eb0bb34ebe61dcc1d6eb92645fb550dff28c4e68effe6fc57c77285a
 Section: Tweaks
 Description: 结合物理按键手势与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
 Author: aa22qq
@@ -127,16 +111,16 @@ Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
-Version: 14.0.0
+Version: 13.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aa22qq
-Installed-Size: 1232
+Installed-Size: 1116
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_14.0.0_iphoneos-arm64e.deb
-Size: 174362
-MD5sum: 93fb023340570aacf99a301a55a66e6b
-SHA1: d0358e008b8209a3839a7d61b2080f031fa3f44b
-SHA256: 8c0b433bbb2ee13f5729b65da4fd0b8cfc5cb28cdac941b04fe90def44ad5577
+Filename: ./debs/com.aa22qq.axiskey_13.0.0_iphoneos-arm64e.deb
+Size: 155952
+MD5sum: 47973a7adbdf255428626e3d4c782d59
+SHA1: 3cf2ec3b883e31bfa52933733b420b6e6265d983
+SHA256: fdf070b20893166d21b3f015a45e203660b9b1b2884f558e3dda3e24c6ef4895
 Section: Tweaks
 Description: 结合物理按键手势与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
 Author: aa22qq
@@ -159,22 +143,18 @@ Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
-Version: 15.0.0
+Version: 14.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aa22qq
-Installed-Size: 1272
+Installed-Size: 1232
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_15.0.0_iphoneos-arm64e.deb
-Size: 176464
-MD5sum: 1349f981242c30f7109f35a22d32710b
-SHA1: 168da52417d94965bf6e46f54a3e21cc6c9b7819
-SHA256: b26d411ba8aea98b5647719ee64e980b62698e7eb636058ed70c291ea2114a09
+Filename: ./debs/com.aa22qq.axiskey_14.0.0_iphoneos-arm64e.deb
+Size: 174362
+MD5sum: 93fb023340570aacf99a301a55a66e6b
+SHA1: d0358e008b8209a3839a7d61b2080f031fa3f44b
+SHA256: 8c0b433bbb2ee13f5729b65da4fd0b8cfc5cb28cdac941b04fe90def44ad5577
 Section: Tweaks
-Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
- 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
- 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
- 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
- 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
+Description: 结合物理按键手势与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
 Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
@@ -189,6 +169,26 @@ Size: 176614
 MD5sum: 2abd4c776cd01e73eb97a4cb2dfd522b
 SHA1: 5b0831901726a825611aa4ece005bb53491ba9b2
 SHA256: c73fecd44abf57ffd4dc5f62f56a4f4311f3dea2d3fa21ae785cbbaa867dbecc
+Section: Tweaks
+Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
+ 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
+ 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
+ 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
+ 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
+Author: aa22qq
+Name: AxisKeyGesture (多维轴向按键手势)
+
+Package: com.aa22qq.axiskey
+Version: 15.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 1272
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.axiskey_15.0.0_iphoneos-arm64e.deb
+Size: 176464
+MD5sum: 1349f981242c30f7109f35a22d32710b
+SHA1: 168da52417d94965bf6e46f54a3e21cc6c9b7819
+SHA256: b26d411ba8aea98b5647719ee64e980b62698e7eb636058ed70c291ea2114a09
 Section: Tweaks
 Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
  支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
@@ -400,26 +400,6 @@ Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
 Version: 21.0.0
-Architecture: iphoneos-arm64
-Maintainer: aa22qq
-Installed-Size: 1552
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_21.0.0_iphoneos-arm64.deb
-Size: 254082
-MD5sum: fe652d905500dc27fdd5f9eed6b09c65
-SHA1: 3dad76e3baa192fa8e9c23ad7731020530a78198
-SHA256: 2a98b94deb79ca6aba4b0a9e3af552942065875c10c0d5723f471ee0d5778589
-Section: Tweaks
-Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
- 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
- 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
- 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
- 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
-Author: aa22qq
-Name: AxisKeyGesture (多维轴向按键手势)
-
-Package: com.aa22qq.axiskey
-Version: 21.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aa22qq
 Installed-Size: 1552
@@ -439,16 +419,16 @@ Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
-Version: 22.0.0
+Version: 21.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
-Installed-Size: 1636
+Installed-Size: 1552
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_22.0.0_iphoneos-arm64.deb
-Size: 277362
-MD5sum: a3c862611dc12908dabffd25fb3a064b
-SHA1: de296fcb91e49c503c137099bb2e8a7e4c0d7062
-SHA256: 9417ec7a9f88a9eead318352a8eed9559a505239150688b81b7105fe4a0ee069
+Filename: ./debs/com.aa22qq.axiskey_21.0.0_iphoneos-arm64.deb
+Size: 254082
+MD5sum: fe652d905500dc27fdd5f9eed6b09c65
+SHA1: 3dad76e3baa192fa8e9c23ad7731020530a78198
+SHA256: 2a98b94deb79ca6aba4b0a9e3af552942065875c10c0d5723f471ee0d5778589
 Section: Tweaks
 Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
  支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
@@ -479,16 +459,16 @@ Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
-Version: 23.0.0
-Architecture: iphoneos-arm64e
+Version: 22.0.0
+Architecture: iphoneos-arm64
 Maintainer: aa22qq
-Installed-Size: 1700
+Installed-Size: 1636
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_23.0.0_iphoneos-arm64e.deb
-Size: 290824
-MD5sum: 052b670dfee46c9fcfc38fa7cf5b0d62
-SHA1: 947313d1dc046b0f64fce73b1cae2fb897942ea2
-SHA256: 6d8f1e5f1e5e62bbdb29c6e984d5f7cacd09263be9428ba4e63ab11534dad565
+Filename: ./debs/com.aa22qq.axiskey_22.0.0_iphoneos-arm64.deb
+Size: 277362
+MD5sum: a3c862611dc12908dabffd25fb3a064b
+SHA1: de296fcb91e49c503c137099bb2e8a7e4c0d7062
+SHA256: 9417ec7a9f88a9eead318352a8eed9559a505239150688b81b7105fe4a0ee069
 Section: Tweaks
 Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
  支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
@@ -509,6 +489,26 @@ Size: 290996
 MD5sum: 2bc6f7afb389bf115f629d61ffcf0752
 SHA1: 5b685422bfc30cdcd1a1c6e6b1d37b761c63f126
 SHA256: 1ca7541a5c75bd4a4195390e8f47e272e4d0a799f655789616f4e43a9bd27445
+Section: Tweaks
+Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
+ 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
+ 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
+ 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
+ 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
+Author: aa22qq
+Name: AxisKeyGesture (多维轴向按键手势)
+
+Package: com.aa22qq.axiskey
+Version: 23.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 1700
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.axiskey_23.0.0_iphoneos-arm64e.deb
+Size: 290824
+MD5sum: 052b670dfee46c9fcfc38fa7cf5b0d62
+SHA1: 947313d1dc046b0f64fce73b1cae2fb897942ea2
+SHA256: 6d8f1e5f1e5e62bbdb29c6e984d5f7cacd09263be9428ba4e63ab11534dad565
 Section: Tweaks
 Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
  支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
@@ -560,26 +560,6 @@ Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
 Version: 24.0.0
-Architecture: iphoneos-arm64
-Maintainer: aa22qq
-Installed-Size: 1780
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_24.0.0_iphoneos-arm64.deb
-Size: 298186
-MD5sum: 4ee730531f848ed3cb92906249f57184
-SHA1: dc951a9cfccbe16f5a39a7fc90c8691a5e8e2701
-SHA256: fe5c52bad3d870f97288ca54104c3cd2865b0c074452194ba1262fd07987bdbc
-Section: Tweaks
-Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
- 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
- 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
- 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
- 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
-Author: aa22qq
-Name: AxisKeyGesture (多维轴向按键手势)
-
-Package: com.aa22qq.axiskey
-Version: 24.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aa22qq
 Installed-Size: 1780
@@ -599,20 +579,64 @@ Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
-Version: 3.0.0
+Version: 24.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
-Installed-Size: 432
+Installed-Size: 1780
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_3.0.0_iphoneos-arm64.deb
-Size: 27140
-MD5sum: 3b29ed671d9bd2b90b020690d1e95f6f
-SHA1: b35a2d3c251feaad344cb676d49bf0b0679e44c6
-SHA256: 28a33bbf51e9cf73cffa15075610ae1a380a733185d60aec3709ea5e3eb2d116
+Filename: ./debs/com.aa22qq.axiskey_24.0.0_iphoneos-arm64.deb
+Size: 298186
+MD5sum: 4ee730531f848ed3cb92906249f57184
+SHA1: dc951a9cfccbe16f5a39a7fc90c8691a5e8e2701
+SHA256: fe5c52bad3d870f97288ca54104c3cd2865b0c074452194ba1262fd07987bdbc
 Section: Tweaks
-Description: 结合物理按键与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
+Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
+ 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
+ 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
+ 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
+ 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
 Author: aa22qq
-Name: AxisKey (多维轴向按键)
+Name: AxisKeyGesture (多维轴向按键手势)
+
+Package: com.aa22qq.axiskey
+Version: 25.0.0
+Architecture: iphoneos-arm64
+Maintainer: aa22qq
+Installed-Size: 1784
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.axiskey_25.0.0_iphoneos-arm64.deb
+Size: 299702
+MD5sum: 2688e3f4a08b056f0500ff46df6f0819
+SHA1: 7a9443bd19aab263674494c678575ce6e65ca32a
+SHA256: cfaa6880745eeac6c33fd53ca9e39112f559d01d0f7dd22f5da9a3990d073fb6
+Section: Tweaks
+Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
+ 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
+ 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
+ 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
+ 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
+Author: aa22qq
+Name: AxisKeyGesture (多维轴向按键手势)
+
+Package: com.aa22qq.axiskey
+Version: 25.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 1784
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.axiskey_25.0.0_iphoneos-arm64e.deb
+Size: 299914
+MD5sum: ee143c24624a34a4f7c8ebcf907b4f68
+SHA1: eb99e3b6159383fa8908576fc1246a27c2eb3df9
+SHA256: 09270ed1d9b6e3441d1cd00fc5a479cb831f98fd71aefeadfa827b4216966c82
+Section: Tweaks
+Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
+ 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
+ 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
+ 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
+ 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
+Author: aa22qq
+Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
 Version: 3.0.0
@@ -631,16 +655,16 @@ Author: aa22qq
 Name: AxisKey (多维轴向按键)
 
 Package: com.aa22qq.axiskey
-Version: 6.0.0
+Version: 3.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
-Installed-Size: 500
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.anthopak.springcuts-rootless | com.anthopak.springcuts
-Filename: ./debs/com.aa22qq.axiskey_6.0.0_iphoneos-arm64.deb
-Size: 45352
-MD5sum: fb1c9ad04b90bc5cada801f2b35f8c3f
-SHA1: a8351e2915389bd83984526f305e08d4cbc93519
-SHA256: 8ccf21cb5a47ea8a3096ba26ba6406076dac9145462827b40ea0b22fce6e37ee
+Installed-Size: 432
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.axiskey_3.0.0_iphoneos-arm64.deb
+Size: 27140
+MD5sum: 3b29ed671d9bd2b90b020690d1e95f6f
+SHA1: b35a2d3c251feaad344cb676d49bf0b0679e44c6
+SHA256: 28a33bbf51e9cf73cffa15075610ae1a380a733185d60aec3709ea5e3eb2d116
 Section: Tweaks
 Description: 结合物理按键与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
 Author: aa22qq
@@ -657,6 +681,22 @@ Size: 45286
 MD5sum: e330d3bcbf601fb73a8ace04b4837e43
 SHA1: 38ace00be26cb37b2bdd54a123ded50caffb7ef8
 SHA256: 834e74c60cc07da0df64f432cf3962b234ff5ca44b709b2c56c9679e88f7caaa
+Section: Tweaks
+Description: 结合物理按键与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
+Author: aa22qq
+Name: AxisKey (多维轴向按键)
+
+Package: com.aa22qq.axiskey
+Version: 6.0.0
+Architecture: iphoneos-arm64
+Maintainer: aa22qq
+Installed-Size: 500
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.anthopak.springcuts-rootless | com.anthopak.springcuts
+Filename: ./debs/com.aa22qq.axiskey_6.0.0_iphoneos-arm64.deb
+Size: 45352
+MD5sum: fb1c9ad04b90bc5cada801f2b35f8c3f
+SHA1: a8351e2915389bd83984526f305e08d4cbc93519
+SHA256: 8ccf21cb5a47ea8a3096ba26ba6406076dac9145462827b40ea0b22fce6e37ee
 Section: Tweaks
 Description: 结合物理按键与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
 Author: aa22qq
@@ -744,22 +784,6 @@ Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.batterycc
 Version: 3.0.0
-Architecture: iphoneos-arm64e
-Maintainer: aa22qq
-Installed-Size: 172
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.aa22qq.batterycc_3.0.0_iphoneos-arm64e.deb
-Size: 7964
-MD5sum: 8c94a5acc369dea877b7f78dbf4e305c
-SHA1: fbe35b8fb21a9cf5eeebd45cf4bcb78b7231ed45
-SHA256: 390774ea9d11007e19b23bad3d213f3a2f5cd7fecc33a519d48a00b4905ee55a
-Section: Tweaks
-Description: 一个可以在 iOS 控制中心以独立模块形式实时显示电池百分比的越狱插件。
-Author: aa22qq
-Name: BatteryCC (控制中心电量显示)
-
-Package: com.aa22qq.batterycc
-Version: 3.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
 Installed-Size: 172
@@ -769,6 +793,22 @@ Size: 8046
 MD5sum: 5ebcca7c76e95ab5839a17bad3772274
 SHA1: 0305898eb0c37b5d620e138719169add53b6e75c
 SHA256: 24c06c01b1ccb5478b3195c640ca5f519bb30bb680bea97927b1a0cd4405c785
+Section: Tweaks
+Description: 一个可以在 iOS 控制中心以独立模块形式实时显示电池百分比的越狱插件。
+Author: aa22qq
+Name: BatteryCC (控制中心电量显示)
+
+Package: com.aa22qq.batterycc
+Version: 3.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.aa22qq.batterycc_3.0.0_iphoneos-arm64e.deb
+Size: 7964
+MD5sum: 8c94a5acc369dea877b7f78dbf4e305c
+SHA1: fbe35b8fb21a9cf5eeebd45cf4bcb78b7231ed45
+SHA256: 390774ea9d11007e19b23bad3d213f3a2f5cd7fecc33a519d48a00b4905ee55a
 Section: Tweaks
 Description: 一个可以在 iOS 控制中心以独立模块形式实时显示电池百分比的越狱插件。
 Author: aa22qq
@@ -923,22 +963,6 @@ Name: LockEventRinger静音控制
 
 Package: com.aa22qq.notiftrigger
 Version: 11.0.0
-Architecture: iphoneos-arm64e
-Maintainer: aa22qq
-Installed-Size: 1108
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.notiftrigger_11.0.0_iphoneos-arm64e.deb
-Size: 203418
-MD5sum: 368e43e03693f9fc8c8600228296ed45
-SHA1: f96afcb93b6c76482e5d8176b1521e1ceca89f33
-SHA256: 937326f1c694f39aafaf9d2d9b5c3f94cd90ea56beccf489aa3be4d5aabb4952
-Section: Tweaks
-Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
-Author: aa22qq
-Name: EventTrigger（事件触发器）
-
-Package: com.aa22qq.notiftrigger
-Version: 11.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
 Installed-Size: 1108
@@ -948,6 +972,22 @@ Size: 203754
 MD5sum: 972429adc44fa4f5a1b5f2a27b0e5e9c
 SHA1: 5c5e8f7557ba8f8b0cd059cbd5d48f0fbf60c327
 SHA256: 4b9adf61ecceb5dc601a6ea5bafd48052e4928ef31003721566474868160ff5b
+Section: Tweaks
+Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
+Author: aa22qq
+Name: EventTrigger（事件触发器）
+
+Package: com.aa22qq.notiftrigger
+Version: 11.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 1108
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.notiftrigger_11.0.0_iphoneos-arm64e.deb
+Size: 203418
+MD5sum: 368e43e03693f9fc8c8600228296ed45
+SHA1: f96afcb93b6c76482e5d8176b1521e1ceca89f33
+SHA256: 937326f1c694f39aafaf9d2d9b5c3f94cd90ea56beccf489aa3be4d5aabb4952
 Section: Tweaks
 Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
 Author: aa22qq
@@ -987,22 +1027,6 @@ Name: EventTrigger（事件触发器）
 
 Package: com.aa22qq.notiftrigger
 Version: 13.0.0
-Architecture: iphoneos-arm64
-Maintainer: aa22qq
-Installed-Size: 1288
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.notiftrigger_13.0.0_iphoneos-arm64.deb
-Size: 257150
-MD5sum: e1aa81b8d7925122612e5073672b3249
-SHA1: 0c40f5727b9fabfd1f9131016bfa841da028eeb0
-SHA256: 21eb805208aa1267b7b1ffc8e5c89f08a23f09b737fde895eef9fb04a84ca450
-Section: Tweaks
-Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
-Author: aa22qq
-Name: EventTrigger（事件触发器）
-
-Package: com.aa22qq.notiftrigger
-Version: 13.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aa22qq
 Installed-Size: 1288
@@ -1012,6 +1036,22 @@ Size: 257180
 MD5sum: c5ef82ced01a3b3c1cde5f9cc87a98f7
 SHA1: 8fa6ae54aa9dca57304a1fdc3d87286389f9c752
 SHA256: 7241861fd5c487bbcc1afd79ee14330be162b67a9baa8d48aab18ad0e6aa3d1d
+Section: Tweaks
+Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
+Author: aa22qq
+Name: EventTrigger（事件触发器）
+
+Package: com.aa22qq.notiftrigger
+Version: 13.0.0
+Architecture: iphoneos-arm64
+Maintainer: aa22qq
+Installed-Size: 1288
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.notiftrigger_13.0.0_iphoneos-arm64.deb
+Size: 257150
+MD5sum: e1aa81b8d7925122612e5073672b3249
+SHA1: 0c40f5727b9fabfd1f9131016bfa841da028eeb0
+SHA256: 21eb805208aa1267b7b1ffc8e5c89f08a23f09b737fde895eef9fb04a84ca450
 Section: Tweaks
 Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
 Author: aa22qq
@@ -1115,22 +1155,6 @@ Name: EventTrigger（事件触发器）
 
 Package: com.aa22qq.notiftrigger
 Version: 16.1.0
-Architecture: iphoneos-arm64e
-Maintainer: aa22qq
-Installed-Size: 1456
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.notiftrigger_16.1.0_iphoneos-arm64e.deb
-Size: 298204
-MD5sum: c8da8abac2e95dc51f25c71a89d16457
-SHA1: 359922c67319bcda16216c30879650df4add3d05
-SHA256: 834209ad8b4ed9bfde717c6b5ed4867fb67e4999222521fe3aeaa71094edf7d9
-Section: Tweaks
-Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
-Author: aa22qq
-Name: EventTrigger（事件触发器）
-
-Package: com.aa22qq.notiftrigger
-Version: 16.1.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
 Installed-Size: 1456
@@ -1140,6 +1164,22 @@ Size: 298136
 MD5sum: f69c2fa62425f4b30e8b2aa2785d353e
 SHA1: 118936c31e44d4f56c42923e2d0f9c4288351ab4
 SHA256: 861d1b678dd7ac9429e745576a962175b1957c896f984ab73f54ee88161b5f43
+Section: Tweaks
+Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
+Author: aa22qq
+Name: EventTrigger（事件触发器）
+
+Package: com.aa22qq.notiftrigger
+Version: 16.1.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 1456
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.notiftrigger_16.1.0_iphoneos-arm64e.deb
+Size: 298204
+MD5sum: c8da8abac2e95dc51f25c71a89d16457
+SHA1: 359922c67319bcda16216c30879650df4add3d05
+SHA256: 834209ad8b4ed9bfde717c6b5ed4867fb67e4999222521fe3aeaa71094edf7d9
 Section: Tweaks
 Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
 Author: aa22qq
@@ -1211,22 +1251,6 @@ Name: NotifTrigger（通知触发器）
 
 Package: com.aa22qq.notiftrigger
 Version: 4.0.0
-Architecture: iphoneos-arm64e
-Maintainer: aa22qq
-Installed-Size: 480
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.anthopak.springcuts-rootless | com.anthopak.springcuts
-Filename: ./debs/com.aa22qq.notiftrigger_4.0.0_iphoneos-arm64e.deb
-Size: 55554
-MD5sum: f0b75453957bbc58dcf08211338342f3
-SHA1: 9428cfa922bdd9a2c24c5a751ce6f50a1c758f27
-SHA256: 9c0018eded3505981b449d1f6d85a6bb0d64aea32afa04135295e52df2c50f75
-Section: Tweaks
-Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
-Author: aa22qq
-Name: NotifTrigger（通知触发器）
-
-Package: com.aa22qq.notiftrigger
-Version: 4.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
 Installed-Size: 480
@@ -1242,16 +1266,16 @@ Author: aa22qq
 Name: NotifTrigger（通知触发器）
 
 Package: com.aa22qq.notiftrigger
-Version: 5.0.0
+Version: 4.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aa22qq
-Installed-Size: 484
+Installed-Size: 480
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.anthopak.springcuts-rootless | com.anthopak.springcuts
-Filename: ./debs/com.aa22qq.notiftrigger_5.0.0_iphoneos-arm64e.deb
-Size: 56878
-MD5sum: f28b2ae7081fad0bb8c79046517d108f
-SHA1: 1f5f0bd3cb0f64e17f66e3b4d209898adf5d31f4
-SHA256: 21d6b66efbbe7ae5752b7e971aebccbc57e375b353d4c4f61ddcd65903a5aef5
+Filename: ./debs/com.aa22qq.notiftrigger_4.0.0_iphoneos-arm64e.deb
+Size: 55554
+MD5sum: f0b75453957bbc58dcf08211338342f3
+SHA1: 9428cfa922bdd9a2c24c5a751ce6f50a1c758f27
+SHA256: 9c0018eded3505981b449d1f6d85a6bb0d64aea32afa04135295e52df2c50f75
 Section: Tweaks
 Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
 Author: aa22qq
@@ -1268,6 +1292,22 @@ Size: 57032
 MD5sum: a27e2feae84e0422b75b28e04ca31db6
 SHA1: c32db7f93f5ace522963985a73bbbb51255c4d14
 SHA256: c1d7c7fcff04e527deae90e0cfd7ef20c5d76edbed105cc83e832685df6e80e0
+Section: Tweaks
+Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
+Author: aa22qq
+Name: NotifTrigger（通知触发器）
+
+Package: com.aa22qq.notiftrigger
+Version: 5.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 484
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.anthopak.springcuts-rootless | com.anthopak.springcuts
+Filename: ./debs/com.aa22qq.notiftrigger_5.0.0_iphoneos-arm64e.deb
+Size: 56878
+MD5sum: f28b2ae7081fad0bb8c79046517d108f
+SHA1: 1f5f0bd3cb0f64e17f66e3b4d209898adf5d31f4
+SHA256: 21d6b66efbbe7ae5752b7e971aebccbc57e375b353d4c4f61ddcd65903a5aef5
 Section: Tweaks
 Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
 Author: aa22qq
@@ -1307,22 +1347,6 @@ Name: NotifTrigger（通知触发器）
 
 Package: com.aa22qq.notiftrigger
 Version: 8.0.0
-Architecture: iphoneos-arm64
-Maintainer: aa22qq
-Installed-Size: 812
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.notiftrigger_8.0.0_iphoneos-arm64.deb
-Size: 140406
-MD5sum: f0a9981ed2eb16677f79f478f37723e0
-SHA1: cf84df9e67f651f93a428c1afaa0165b50063398
-SHA256: cf0e174ecabb6a99451e53498f93e669fed7e394cc921d00bbbb2ce8176392e6
-Section: Tweaks
-Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
-Author: aa22qq
-Name: EventTrigger（事件触发器）
-
-Package: com.aa22qq.notiftrigger
-Version: 8.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aa22qq
 Installed-Size: 812
@@ -1332,6 +1356,22 @@ Size: 140194
 MD5sum: 49f92ed4c639fd07c6cb7e4bc5721124
 SHA1: e3d15ff9e9d9357953281509c00baef8f3bf44e6
 SHA256: f2d79395161d4f372903b3dfaa8b6afa7b32a3b27b829467b6dd4b48b6cd66f2
+Section: Tweaks
+Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
+Author: aa22qq
+Name: EventTrigger（事件触发器）
+
+Package: com.aa22qq.notiftrigger
+Version: 8.0.0
+Architecture: iphoneos-arm64
+Maintainer: aa22qq
+Installed-Size: 812
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.notiftrigger_8.0.0_iphoneos-arm64.deb
+Size: 140406
+MD5sum: f0a9981ed2eb16677f79f478f37723e0
+SHA1: cf84df9e67f651f93a428c1afaa0165b50063398
+SHA256: cf0e174ecabb6a99451e53498f93e669fed7e394cc921d00bbbb2ce8176392e6
 Section: Tweaks
 Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
 Author: aa22qq
