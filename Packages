@@ -759,46 +759,6 @@ Author: aa22qq
 Name: AxisKeyGesture (多维轴向按键手势)
 
 Package: com.aa22qq.axiskey
-Version: 28.1.0
-Architecture: iphoneos-arm64e
-Maintainer: aa22qq
-Installed-Size: 1880
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_28.1.0_iphoneos-arm64e.deb
-Size: 321258
-MD5sum: 0a0c68758c58e8fbc2512a6faaf25547
-SHA1: 6154eef1c069a04c776bc1e5af7252fa4a3b407e
-SHA256: ad7ed43d0dc65c3d6b2f87b6074a654045d05e382eb12d39e587c1fbe1f08796
-Section: Tweaks
-Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
- 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
- 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
- 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
- 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
-Author: aa22qq
-Name: AxisKeyGesture (多维轴向按键手势)
-
-Package: com.aa22qq.axiskey
-Version: 28.1.0
-Architecture: iphoneos-arm64
-Maintainer: aa22qq
-Installed-Size: 1880
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.aa22qq.axiskey_28.1.0_iphoneos-arm64.deb
-Size: 321258
-MD5sum: d335c436ce61ed86eb9cbf5afe5b05b7
-SHA1: 0cc113a7788b298e39da61bbbf35988cf396b1ec
-SHA256: 952d46dd241d06ceb047625dc2bb33e920fd902fbd7fa26064db0888255e2bb9
-Section: Tweaks
-Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
- 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
- 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
- 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
- 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
-Author: aa22qq
-Name: AxisKeyGesture (多维轴向按键手势)
-
-Package: com.aa22qq.axiskey
 Version: 3.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
