@@ -1634,6 +1634,38 @@ Author: aa22qq
 Name: EventTrigger（事件触发器）
 
 Package: com.aa22qq.notiftrigger
+Version: 22.0.0
+Architecture: iphoneos-arm64
+Maintainer: aa22qq
+Installed-Size: 2048
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.notiftrigger_22.0.0_iphoneos-arm64.deb
+Size: 399770
+MD5sum: 55e58fd8622a3c0292415b1bd551f09f
+SHA1: eb75fcd7e9ad6f705ddd76c5ab3a5a33b3862e65
+SHA256: db01914757ca8333f40c8acc24eb626695b5896834dc61144eb3bc09a7c1d3e0
+Section: Tweaks
+Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
+Author: aa22qq
+Name: EventTrigger（事件触发器）
+
+Package: com.aa22qq.notiftrigger
+Version: 22.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 2048
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.aa22qq.notiftrigger_22.0.0_iphoneos-arm64e.deb
+Size: 398584
+MD5sum: 8f724f0295c485d48ba391ac7d352912
+SHA1: a76083f19dbfa16ba7f358a5d7d07a28ca9d0c8d
+SHA256: dced4fced44498e5ea7478654b0ea0adeedb390c8581739c9571657c019c5e53
+Section: Tweaks
+Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机灵的小宠物，帮你盯紧手机里的每一条通知。只要暗号（关键词）对上，它就会乖乖帮你去开门（打开 App）、传纸条（快捷指令）或者搬东西（运行脚本）。让通知不再冷冰冰，贴心又好玩！
+Author: aa22qq
+Name: EventTrigger（事件触发器）
+
+Package: com.aa22qq.notiftrigger
 Version: 3.0.0
 Architecture: iphoneos-arm64
 Maintainer: aa22qq
