@@ -1977,6 +1977,38 @@ Description: 主人看消息，小助手来跑腿！NotifTrigger 就像一只机
 Author: aa22qq
 Name: EventTrigger（事件触发器）
 
+Package: com.aa22qq.supercuts
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: aa22qq
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.aa22qq.supercuts_1.0.0_iphoneos-arm64.deb
+Size: 6280
+MD5sum: 45a51ce50506585a44792378d1d674f2
+SHA1: d3bea1eb611acc11bffac581e2193f066fe47741
+SHA256: bc044289243e3a579da9f455ecb9f624796292e35a0dc246ccd28a87acfbb48e
+Section: Tweaks
+Description: 快捷指令与自动化增强插件：支持敏感动作免解锁验证、自动化免确认静默运行、隐藏顶部运行进度横幅及禁用自动化通知。无设置面板，安装即生效。
+Author: aa22qq
+Name: supercuts（快捷指令增强）
+
+Package: com.aa22qq.supercuts
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aa22qq
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.aa22qq.supercuts_1.0.0_iphoneos-arm64e.deb
+Size: 6220
+MD5sum: 0fc2d40e1f6e87edac494a2e015b42c0
+SHA1: 6df66dc128e56db4d5e34c597d2a6d4292f0b193
+SHA256: b3d334d568802a8ee8599148a2efae0ebb194cb1c65c253579090722bf97813f
+Section: Tweaks
+Description: 快捷指令与自动化增强插件：支持敏感动作免解锁验证、自动化免确认静默运行、隐藏顶部运行进度横幅及禁用自动化通知。无设置面板，安装即生效。
+Author: aa22qq
+Name: supercuts（快捷指令增强）
+
 Package: com.aa2qq.locationmanagercontrol
 Version: 1.0.1
 Architecture: iphoneos-arm64
