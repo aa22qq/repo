@@ -1077,10 +1077,10 @@ Maintainer: aa22qq
 Installed-Size: 1944
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: ./debs/com.aa22qq.axiskey_35.2.0_iphoneos-arm64e.deb
-Size: 339800
-MD5sum: fe9c504b9ef7a3d1d9143905f5def054
-SHA1: 6359ac3089b19ff873624901ed68914b9411e231
-SHA256: 6b8609a4570205bb7983000718670583acbdfcfa12361f36f63583a7b282e7d2
+Size: 340722
+MD5sum: 733c11a9390f5ca2f9d124cb7f933a5b
+SHA1: ed6c6a7523d0be4465e2a43c2c97fc2354525d1e
+SHA256: 112a0b1b8cc997d474b6078c3ff302b15719113639808c890f3259855760e021
 Section: Tweaks
 Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
  支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
@@ -1097,10 +1097,10 @@ Maintainer: aa22qq
 Installed-Size: 1944
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: ./debs/com.aa22qq.axiskey_35.2.0_iphoneos-arm64.deb
-Size: 339604
-MD5sum: bd7ba157ec9658ad752b9a492e36081b
-SHA1: 34da62be3e836f365df37626a2a87ceeffcf9661
-SHA256: 857d016a678bb6ffb669f842b9a2e37fce0b5b83fce037d46b26632b8551eb76
+Size: 340628
+MD5sum: 899deb46855d7e2a38ec0b9487b77904
+SHA1: 6f5218f9fa2b40b544895223a09ee7cfa166b401
+SHA256: 6a491c52bb5b36c9654ddee31a977207880464a11eb2770327c87c423682163f
 Section: Tweaks
 Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
  支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
